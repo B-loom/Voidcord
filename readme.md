@@ -37,6 +37,13 @@ together in one application: one window per account, the same client for all of 
 
 ---
 
+## 🚀 Coming soon: Voidcord 1.3.3
+
+Version **1.3.3** will bring **a lot of new features**. Its release date is not set yet,
+but it should arrive **in less than a month**.
+
+---
+
 ## The website
 
 **https://b-loom.github.io/Voidcord/**
@@ -168,6 +175,13 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > chose casse et le moment où c'est réparé.
 
 `requirement` installs the root lockfile, checks out the pinned Vencord, BotClient plugin, and Discohook revisions from `scripts/build-dependencies.json`. Existing checkouts are never reset; a mismatched revision stops with an error so local work is not lost. `build` packages locally without publishing. Maintainers should use the [release process](docs/release-process.md) for tags and artifacts. After building, run `npm run typecheck` for TypeScript and `npm test` on Windows for the Electron integration suite. Use `npm start` to launch the app.
+
+---
+
+## 🚀 Bientôt : Voidcord 1.3.3
+
+La **1.3.3** apportera **beaucoup de nouvelles fonctionnalités**. Sa date de sortie n'est
+pas encore fixée, mais elle devrait arriver **en moins d'un mois**.
 
 ---
 

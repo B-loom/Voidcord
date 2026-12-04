@@ -31,6 +31,13 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 ---
 
+## 🚀 Bientôt : Voidcord 1.3.3
+
+La **1.3.3** apportera **beaucoup de nouvelles fonctionnalités**. Sa date de sortie n'est
+pas encore fixée, mais elle devrait arriver **en moins d'un mois**.
+
+---
+
 ## Le site
 
 **https://b-loom.github.io/Voidcord/**

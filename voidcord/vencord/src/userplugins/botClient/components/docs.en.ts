@@ -42,6 +42,13 @@ together in one application: one window per account, the same client for all of 
 
 ---
 
+## 🚀 Coming soon: Voidcord 1.3.3
+
+Version **1.3.3** will bring **a lot of new features**. Its release date is not set yet,
+but it should arrive **in less than a month**.
+
+---
+
 ## The website
 
 **https://b-loom.github.io/Voidcord/**
