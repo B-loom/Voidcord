@@ -4,9 +4,30 @@
   Toute modification faite directement dans ce fichier sera perdue.
 -->
 
-**English below · [Version française](#francais)**
+<div align="center">
+
+<img src="docs/icon.png" alt="Voidcord" width="120">
 
 # Voidcord
+
+**Your Discord accounts and your bots in one desktop app — one window per account, the same client for all of them.**
+
+![Windows](https://img.shields.io/badge/Windows-1.3.2-7c5cff?logo=windows)
+![Android](https://img.shields.io/badge/Android-in%20development-3ddc84?logo=android)
+![Electron](https://img.shields.io/badge/made%20with-Electron-47848f?logo=electron)
+[![Discord](https://img.shields.io/badge/Discord-help%20server-5865f2?logo=discord&logoColor=white)](https://discord.gg/TNTYSmy4mX)
+
+🌌 **Website / Site : [b-loom.github.io/Voidcord](https://b-loom.github.io/Voidcord/)**
+
+**[English](#english)** · **[Français](#francais)**
+
+</div>
+
+---
+
+<a name="english"></a>
+
+## 🇬🇧 English
 
 Voidcord is a desktop Discord client that brings **your Discord accounts** and **your bots**
 together in one application: one window per account, the same client for all of them.
@@ -33,24 +54,56 @@ together in one application: one window per account, the same client for all of 
 > wait for **aiko-chan-ai** to publish an update to the original project, then carry it
 > over here. So time can pass between something breaking and it being fixed.
 
-`requirement` installs the root lockfile, checks out the pinned Vencord, BotClient plugin, and Discohook revisions from `scripts/build-dependencies.json`. Existing checkouts are never reset; a mismatched revision stops with an error so local work is not lost. `build` packages locally without publishing. Maintainers should use the [release process](docs/release-process.md) for tags and artifacts. After building, run `npm run typecheck` for TypeScript and `npm test` on Windows for the Electron integration suite. Use `npm start` to launch the app.
+---
+
+## 💬 A word from Bloom
+
+> Hello! I'm Bloom. Right now, I am spending almost all my time on
+> **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, my Minecraft launcher written in
+> Rust. **Until I have finished all of its versions, Voidcord will not move forward much.**
+> But I am not giving it up: as soon as YOUlauncher is done, I will get back to Voidcord.
+
+> **Version 1.3.3 is still coming, and it will be better.** It will bring a lot of new
+> features, and it will be improved even beyond what was planned. Its release date is not
+> set yet.
+
+## 📈 Progress
+
+**🖥️ Windows** — ✅ available: Voidcord 1.3.2
+
+<img src=".github/readme/avancement-windows.svg" width="460" alt="Windows: 100 %">
+
+**📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), not released yet
+
+<img src=".github/readme/avancement-android.svg" width="460" alt="Android: in development">
+
+**🚀 Voidcord 1.3.3** — ⏸️ paused while I finish YOUlauncher
+
+<img src=".github/readme/avancement-1.3.3.svg" width="460" alt="Voidcord 1.3.3: paused">
 
 ---
 
-## 🚀 Coming soon: Voidcord 1.3.3
+## 🗂️ Versions
 
-Version **1.3.3** will bring **a lot of new features**. Its release date is not set yet,
-but it should arrive **in less than a month**.
+| Version | Released | What it brings | Download | Status |
+|:--|:--|:--|:--|:--|
+| **Voidcord 1.3.3** | coming | A lot of new features | ⚪ Not out yet | ⏸️ **Paused** |
+| **Voidcord 1.3.2** | 04/12/2026 | Based on **DiscordBotClient 3.10.7** · fonts, call encryption, attachments and microphone fixed | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Latest** |
+| **Voidcord 1.3.1** | 09/11/2026 | Nebula becomes Voidcord | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/v1.3.1) | 🟡 Update recommended |
+| **Nebula 1.2.4 → 1.2.9** | 29/10 → 07/11/2026 | The first versions, under the old name | 🟢 [Available](https://github.com/B-loom/Voidcord/releases) | 🔴 No longer supported: install Voidcord |
+
+💜 latest version · 🟡 still works, update when you want · 🔴 no longer supported ·
+⏸️ paused. Voidcord offers the update itself when it starts.
 
 ---
 
-## The website
+## 🌐 The website
 
 **https://b-loom.github.io/Voidcord/**
 
 Download, documentation, what's new and licence, all in one place.
 
-## Installing
+## 📥 Installing
 
 Download the latest installer from the website or from the
 [Releases](https://github.com/B-loom/Voidcord/releases) page, then run it.
@@ -59,7 +112,7 @@ It lets you choose the install folder and creates the usual shortcuts.
 Windows will probably show a warning on launch: the application is not signed with a paid
 certificate. Go through "More info", then "Run anyway".
 
-## Signing in
+## 🔑 Signing in
 
 ### With a Discord account
 
@@ -81,7 +134,7 @@ Paste the bot's token on the login screen. Remember to enable the **MessageConte
 in your application's settings on the developer portal, otherwise the client will show
 empty messages.
 
-## Several accounts at once
+## 🪟 Several accounts at once
 
 Every saved account opens in its own window, with its own session: one user account and ten
 bots can run side by side without getting in each other's way. The "Open in a new window"
@@ -89,7 +142,7 @@ button in the login window does this.
 
 In the account picker, user accounts and bots are listed under two separate headings.
 
-## What a bot cannot do
+## 🤖 What a bot cannot do
 
 A bot has no Nitro, no subscription and no payment method; it has no friends and no direct
 messages in the usual sense, and it cannot join a server from a client — only the server
@@ -98,7 +151,7 @@ owner can add it, through its OAuth invite link.
 The pages concerned are not hidden: they explain why they are of no use here. With a user
 account, the usual Discord client comes back.
 
-## What Voidcord adds
+## ✨ What Voidcord adds
 
 - **Game detection**: the game you are playing shows on your profile, without the official
   client.
@@ -106,9 +159,9 @@ account, the usual Discord client comes back.
   simpler embed editor is still available in the BotClient plugin's settings.
 - **Appearance**: a plugin to change the displayed name and pick your badges. Purely
   visual, nothing is sent to Discord.
-- **Interface in French**, error messages included.
+- **Interface in French or English**, error messages included.
 
-## Settings
+## ⚙️ Settings
 
 Right-click the icon in the system tray, then **Settings**, to open the settings window:
 startup screen style, encrypted DNS and which provider, system proxy, guilds per shard,
@@ -116,7 +169,7 @@ automatic update checks. A search box at the top of the window finds a setting b
 
 Some settings only take effect on the next launch; the window says so for each of them.
 
-## Updates
+## 🔄 Updates
 
 Shortly after starting, Voidcord checks whether a newer version exists on this repository's
 releases page. If there is one, a notification tells you and the update downloads in the
@@ -128,24 +181,50 @@ remains available.
 Each version's changes are in the client's **Voidcord → What's new** tab, and this page is
 the text you are reading in **Voidcord → Documentation**.
 
-## A bug, a question?
+---
+
+## 🐞 A bug, a question?
 
 Join the Discord server: **https://discord.gg/TNTYSmy4mX**
 
 That is the only place where I answer. For a bug, say what you were doing, what happened,
-and whether you were signed in with an account or with a bot — the two do not follow the
-same path through the application, and the answer depends on it.
+your Voidcord version, and whether you were signed in with an account or with a bot — the
+two do not follow the same path through the application, and the answer depends on it.
+**Never post** your password or your tokens.
 
-## Licence and credits
+### Credits
+
+Voidcord stands on the work of these projects. Thank you to their authors.
+
+| Project | What Voidcord uses | Licence |
+| --- | --- | --- |
+| [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | The whole base: the local server, the client, bot sign-in | GPL-3.0 |
+| [Vencord](https://github.com/Vendicated/Vencord) | The plugin system Voidcord's screens run on | GPL-3.0 |
+| [Electron](https://www.electronjs.org) | The desktop window | MIT |
+| [nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) | Node.js in the Android version | MIT |
+| [Claude](https://claude.ai) (Anthropic) | Helped write and test the code of this project | — |
+
+### Building
+
+- Dependencies and the Vencord clone: `npm run requirement`.
+- Application, installer and website: `npm run build` → `dist\Voidcord-win-x64.exe`.
+- Run from source: `npm run test:app`.
+- Android version: see [docs/ANDROID.md](docs/ANDROID.md).
+
+## 📜 Licence and credits
 
 Original work: **[aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient)**.
-Voidcord is a personal modification of it, written with Claude.
+Voidcord is a personal modification of it, written with Claude, and distributed under the
+GPL-3.0 licence.
+
+Discord is a trademark of Discord Inc. Voidcord is not affiliated with or endorsed by
+Discord.
 
 ---
 
 <a name="francais"></a>
 
-# Voidcord
+## 🇫🇷 Français
 
 Voidcord est un client Discord de bureau qui réunit **tes comptes Discord** et **tes bots**
 dans une seule application : une fenêtre par compte, le même client pour tous.
@@ -174,24 +253,57 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > puis je la reprends ici. Il peut donc s'écouler du temps entre le moment où quelque
 > chose casse et le moment où c'est réparé.
 
-`requirement` installs the root lockfile, checks out the pinned Vencord, BotClient plugin, and Discohook revisions from `scripts/build-dependencies.json`. Existing checkouts are never reset; a mismatched revision stops with an error so local work is not lost. `build` packages locally without publishing. Maintainers should use the [release process](docs/release-process.md) for tags and artifacts. After building, run `npm run typecheck` for TypeScript and `npm test` on Windows for the Electron integration suite. Use `npm start` to launch the app.
+---
+
+## 💬 Le mot de Bloom
+
+> Salut ! Je suis Bloom. En ce moment, je consacre presque tout mon temps à
+> **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, mon launcher Minecraft écrit
+> en Rust. **Tant que je n'aurai pas fini toutes ses versions, Voidcord n'avancera plus
+> beaucoup.** Mais je ne l'abandonne pas : dès que YOUlauncher est terminé, je reprends
+> Voidcord.
+
+> **La 1.3.3 arrive quand même, et en mieux.** Elle apportera beaucoup de nouvelles
+> fonctionnalités, et elle sera encore plus améliorée que ce qui était prévu. Sa date de
+> sortie n'est pas encore fixée.
+
+## 📈 Avancement
+
+**🖥️ Windows** — ✅ disponible : Voidcord 1.3.2
+
+<img src=".github/readme/avancement-windows.svg" width="460" alt="Windows : 100 %">
+
+**📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), pas encore publiée
+
+<img src=".github/readme/avancement-android.svg" width="460" alt="Android : en développement">
+
+**🚀 Voidcord 1.3.3** — ⏸️ en pause, le temps de finir YOUlauncher
+
+<img src=".github/readme/avancement-1.3.3.svg" width="460" alt="Voidcord 1.3.3 : en pause">
 
 ---
 
-## 🚀 Bientôt : Voidcord 1.3.3
+## 🗂️ Versions
 
-La **1.3.3** apportera **beaucoup de nouvelles fonctionnalités**. Sa date de sortie n'est
-pas encore fixée, mais elle devrait arriver **en moins d'un mois**.
+| Version | Sortie | Ce qu'elle apporte | Téléchargement | Statut |
+|:--|:--|:--|:--|:--|
+| **Voidcord 1.3.3** | à venir | Beaucoup de nouvelles fonctionnalités | ⚪ Pas encore sortie | ⏸️ **En pause** |
+| **Voidcord 1.3.2** | 04/12/2026 | Base **DiscordBotClient 3.10.7** · polices, chiffrement des appels, pièces jointes et micro réparés | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Dernière** |
+| **Voidcord 1.3.1** | 09/11/2026 | Nebula devient Voidcord | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/v1.3.1) | 🟡 Mise à jour conseillée |
+| **Nebula 1.2.4 → 1.2.9** | 29/10 → 07/11/2026 | Les premières versions, sous l'ancien nom | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases) | 🔴 Plus suivie : installe Voidcord |
+
+💜 dernière version · 🟡 fonctionne encore, mets à jour quand tu veux · 🔴 plus suivie ·
+⏸️ en pause. Voidcord te propose lui-même la mise à jour à son démarrage.
 
 ---
 
-## Le site
+## 🌐 Le site
 
 **https://b-loom.github.io/Voidcord/**
 
 Téléchargement, documentation, nouveautés et licence, au même endroit.
 
-## Installer
+## 📥 Installer
 
 Télécharge l'installateur de la dernière version depuis le site ou depuis la page
 [Releases](https://github.com/B-loom/Voidcord/releases), puis lance-le.
@@ -201,7 +313,7 @@ Windows affichera probablement un avertissement au lancement : l'application n'e
 signée par un certificat payant. Passe par « Informations complémentaires » puis
 « Exécuter quand même ».
 
-## Se connecter
+## 🔑 Se connecter
 
 ### Avec un compte Discord
 
@@ -224,7 +336,7 @@ Colle le token du bot sur l'écran de connexion. Pense à activer l'intent
 **MessageContent** dans les paramètres de ton application sur le portail développeur,
 sinon le client affichera des messages vides.
 
-## Plusieurs comptes à la fois
+## 🪟 Plusieurs comptes à la fois
 
 Chaque compte enregistré s'ouvre dans sa propre fenêtre, avec sa propre session : un
 compte utilisateur et dix bots peuvent tourner côte à côte sans se gêner. Le bouton
@@ -233,7 +345,7 @@ compte utilisateur et dix bots peuvent tourner côte à côte sans se gêner. Le
 Dans le sélecteur de comptes, les comptes utilisateurs et les bots sont rangés sous deux
 intitulés séparés.
 
-## Ce qu'un bot ne peut pas faire
+## 🤖 Ce qu'un bot ne peut pas faire
 
 Un bot n'a ni Nitro, ni abonnement, ni moyen de paiement ; il n'a pas d'amis et pas de
 messages privés au sens habituel, et il ne peut pas rejoindre un serveur depuis un client
@@ -242,7 +354,7 @@ messages privés au sens habituel, et il ne peut pas rejoindre un serveur depuis
 Les pages concernées ne sont pas cachées : elles expliquent pourquoi elles ne servent à
 rien ici. Avec un compte utilisateur, le client Discord habituel revient.
 
-## Ce que Voidcord ajoute
+## ✨ Ce que Voidcord ajoute
 
 - **Détection des jeux** : le jeu en cours apparaît sur le profil, sans le client officiel.
 - **Éditeur de messages** : embeds, boutons, fichiers et catalogue d'émojis, pour les bots.
@@ -250,9 +362,9 @@ rien ici. Avec un compte utilisateur, le client Discord habituel revient.
   BotClient.
 - **Apparence** : un plugin pour changer le nom affiché et choisir ses badges. Purement
   visuel, rien n'est envoyé à Discord.
-- **Interface en français**, y compris les messages d'erreur.
+- **Interface en français ou en anglais**, y compris les messages d'erreur.
 
-## Réglages
+## ⚙️ Réglages
 
 Un clic droit sur l'icône dans la zone de notification, puis **Paramètres**, ouvre la
 fenêtre des réglages : style de l'écran de démarrage, DNS chiffré et choix du
@@ -262,7 +374,7 @@ mises à jour. Une recherche en haut de la fenêtre retrouve un réglage par son
 Certains réglages ne prennent effet qu'au lancement suivant ; la fenêtre le dit pour
 chacun d'eux.
 
-## Mises à jour
+## 🔄 Mises à jour
 
 Voidcord regarde, peu après son démarrage, s'il existe une version plus récente sur la page
 des releases de ce dépôt. Si c'est le cas, une notification te le dit et la mise à jour se
@@ -274,15 +386,41 @@ l'onglet **Voidcord**, reste possible.
 Les nouveautés de chaque version sont dans l'onglet **Voidcord → Nouveautés** du client, et
 cette page est le texte que tu lis dans **Voidcord → Documentation**.
 
-## Un bug, une question ?
+---
+
+## 🐞 Un bug, une question ?
 
 Rejoins le serveur Discord : **https://discord.gg/TNTYSmy4mX**
 
 C'est le seul endroit où je réponds. Pour un bug, dis ce que tu faisais, ce qui s'est passé,
-et si tu étais connecté avec un compte ou avec un bot — les deux ne suivent pas le même
-chemin dans l'application, et la réponse en dépend.
+ta version de Voidcord, et si tu étais connecté avec un compte ou avec un bot — les deux ne
+suivent pas le même chemin dans l'application, et la réponse en dépend. **Ne poste jamais**
+ton mot de passe ni tes tokens.
 
-## Licence et crédits
+### Crédits
+
+Voidcord repose sur le travail de ces projets. Merci à leurs auteurs.
+
+| Projet | Ce que Voidcord en utilise | Licence |
+| --- | --- | --- |
+| [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | Toute la base : le serveur local, le client, la connexion des bots | GPL-3.0 |
+| [Vencord](https://github.com/Vendicated/Vencord) | Le système de plugins sur lequel tournent les écrans de Voidcord | GPL-3.0 |
+| [Electron](https://www.electronjs.org) | La fenêtre de bureau | MIT |
+| [nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) | Node.js dans la version Android | MIT |
+| [Claude](https://claude.ai) (Anthropic) | A aidé à écrire et à tester le code du projet | — |
+
+### Compiler
+
+- Dépendances et clone de Vencord : `npm run requirement`.
+- Application, installateur et site : `npm run build` → `dist\Voidcord-win-x64.exe`.
+- Lancer depuis les sources : `npm run test:app`.
+- Version Android : voir [docs/ANDROID.md](docs/ANDROID.md).
+
+## 📜 Licence et crédits
 
 Travail d'origine : **[aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient)**.
-Voidcord en est une modification personnelle, écrite avec Claude.
+Voidcord en est une modification personnelle, écrite avec Claude, et distribuée sous
+licence GPL-3.0.
+
+Discord est une marque de Discord Inc. Voidcord n'est ni affilié à Discord, ni approuvé
+par Discord.

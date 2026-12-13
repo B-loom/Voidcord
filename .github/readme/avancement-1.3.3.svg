@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="46" viewBox="0 0 460 46" role="img" aria-label="Voidcord 1.3.3: paused">
+  <title>Voidcord 1.3.3: paused</title>
+  <defs>
+    <linearGradient id="vide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070f"/><stop offset="0.55" stop-color="#0f1020"/><stop offset="1" stop-color="#140b2b"/>
+    </linearGradient>
+    <linearGradient id="void" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b1d8f"/><stop offset="0.45" stop-color="#7c5cff"/><stop offset="0.8" stop-color="#b18cff"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="reflet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="balayage" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="flou" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+    <clipPath id="piste"><rect x="4" y="7" width="380" height="32" rx="16"/></clipPath>
+    <clipPath id="plein"><rect x="4" y="7" width="0" height="32" rx="16"/></clipPath>
+  </defs>
+  <rect x="4" y="7" width="380" height="32" rx="16" fill="url(#vide)" stroke="#2c2560" stroke-width="1.2"/>
+  <g clip-path="url(#piste)">
+    <circle cx="252.1" cy="25.9" r="1.30" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.47s" begin="2.54s" repeatCount="indefinite"/></circle><circle cx="365.9" cy="21.6" r="1.04" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.61s" begin="2.93s" repeatCount="indefinite"/></circle><circle cx="143.9" cy="13.7" r="0.88" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.47s" begin="2.13s" repeatCount="indefinite"/></circle><circle cx="277.8" cy="33.0" r="1.37" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.11s" begin="0.71s" repeatCount="indefinite"/></circle><circle cx="299.1" cy="14.3" r="1.51" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.30s" begin="1.91s" repeatCount="indefinite"/></circle><circle cx="268.4" cy="23.8" r="0.99" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.44s" begin="1.69s" repeatCount="indefinite"/></circle><circle cx="325.5" cy="18.0" r="1.26" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.57s" begin="1.19s" repeatCount="indefinite"/></circle><circle cx="84.0" cy="25.0" r="0.75" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.50s" begin="2.47s" repeatCount="indefinite"/></circle><circle cx="137.0" cy="27.0" r="1.47" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.93s" begin="0.92s" repeatCount="indefinite"/></circle><circle cx="342.2" cy="12.0" r="0.64" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.49s" begin="0.06s" repeatCount="indefinite"/></circle><circle cx="261.9" cy="31.8" r="0.69" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.12s" begin="2.84s" repeatCount="indefinite"/></circle><circle cx="264.3" cy="15.9" r="0.63" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.95s" begin="0.05s" repeatCount="indefinite"/></circle><circle cx="303.8" cy="25.0" r="1.33" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.96s" begin="0.99s" repeatCount="indefinite"/></circle><circle cx="269.6" cy="33.0" r="1.10" fill="#fff" opacity="0.9"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.88s" begin="2.33s" repeatCount="indefinite"/></circle>
+    <g opacity="0.45">
+      <rect x="4" y="9" width="0" height="28" rx="16" fill="url(#void)" filter="url(#flou)" opacity="0.7"/>
+      <g clip-path="url(#plein)">
+        <rect x="4" y="7" width="0" height="32" rx="16" fill="url(#void)"/>
+        
+        <rect x="4" y="7" width="0" height="32" rx="16" fill="url(#reflet)"/>
+      </g>
+    </g>
+    
+  </g>
+  <g fill="#ffb86b"><rect x="402" y="14" width="6" height="18" rx="2"/><rect x="414" y="14" width="6" height="18" rx="2"/><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></g>
+</svg>

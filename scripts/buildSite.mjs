@@ -15,6 +15,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { horsGithub } from "./readmeGithub.mjs";
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = path.join(root, "docs");
 
@@ -391,7 +393,7 @@ for (const langue of LANGUES) {
     const dossier = path.join(out, langue.dossier);
     fs.mkdirSync(dossier, { recursive: true });
 
-    const readme = fs.readFileSync(path.join(root, langue.readme), "utf8");
+    const readme = horsGithub(fs.readFileSync(path.join(root, langue.readme), "utf8"));
     const changelog = langue.changelog();
 
     const pages = [

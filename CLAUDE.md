@@ -48,6 +48,12 @@ clone. L'inverse annulerait la synchronisation en silence — c'est arrivé une 
 Le site paraît en deux langues : l'anglais à la racine de `docs/`, le français sous
 `docs/fr/`, chaque page portant le lien vers son équivalent dans l'autre langue.
 
+Le client et le site n'ont qu'un petit lecteur Markdown, sans tableaux ni images. Ce qui
+ne vaut que pour GitHub (avancement, tableau des versions, crédits) s'écrit dans les readme
+entre `<!-- github -->` et `<!-- /github -->`, que `scripts/readmeGithub.mjs` retire pour
+eux ; l'en-tête à badges de `readme.md` est fabriquée par `syncReadme`. Les barres
+d'avancement sont dans `.github/readme/`.
+
 Ne jamais modifier à la main `docs/**.html`, `readme.md`, ni le `README` dans `docs.ts` :
 la modification serait écrasée au build suivant. `readme.md` est la page d'accueil du
 dépôt, produite en réunissant l'anglais puis le français ; les originaux sont
@@ -101,6 +107,8 @@ renuméroter tout l'historique pour cela.
 1. Numéro dans `package.json`.
 2. Entrée de changelog en tête de `CHANGELOG` dans
    `voidcord/vencord/src/userplugins/botClient/components/docs.ts`.
+   Ligne de la nouvelle version, et statut des anciennes, dans le tableau « Versions » de
+   `readme.fr.md` et `readme.en.md` (le badge de version, lui, suit `package.json`).
 3. `npm run build` — compile l'app, l'installateur et le site. Fermer Voidcord avant, sinon
    le build échoue sur un fichier verrouillé.
 4. Commit, push.

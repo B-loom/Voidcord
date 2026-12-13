@@ -18,6 +18,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { horsGithub, pourGithub } from "./readmeGithub.mjs";
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 /*
  * La documentation est écrite dans les sources versionnées, pas dans le clone : le
@@ -47,7 +49,7 @@ function ecrireSiChange (chemin, contenu) {
  * `suivante` est la constante qui vient après, et marque la fin du texte.
  */
 function porter (source, cible, nom, suivante) {
-    const texte = fs.readFileSync(source, "utf8");
+    const texte = horsGithub(fs.readFileSync(source, "utf8"));
     const fichier = fs.readFileSync(cible, "utf8");
 
     const debut = fichier.indexOf(`export const ${nom} = \``);
@@ -63,11 +65,39 @@ function porter (source, cible, nom, suivante) {
 /*
  * La page d'accueil du dépôt est lue par des gens qui ne parlent pas forcément français,
  * et GitHub n'affiche qu'un README : l'anglais passe donc devant, le français suit sous
- * un trait. Un sommaire en tête évite d'avoir à faire défiler pour trouver sa langue.
+ * un trait. Une en-tête commune, avec les badges et le lien vers chaque langue, évite
+ * d'avoir à faire défiler pour trouver la sienne. Le badge de version suit package.json.
  */
+function enTete () {
+    const { version } = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
+
+    return [
+        '<div align="center">',
+        "",
+        '<img src="docs/icon.png" alt="Voidcord" width="120">',
+        "",
+        "# Voidcord",
+        "",
+        "**Your Discord accounts and your bots in one desktop app — one window per account, the same client for all of them.**",
+        "",
+        `![Windows](https://img.shields.io/badge/Windows-${version}-7c5cff?logo=windows)`,
+        "![Android](https://img.shields.io/badge/Android-in%20development-3ddc84?logo=android)",
+        "![Electron](https://img.shields.io/badge/made%20with-Electron-47848f?logo=electron)",
+        "[![Discord](https://img.shields.io/badge/Discord-help%20server-5865f2?logo=discord&logoColor=white)](https://discord.gg/TNTYSmy4mX)",
+        "",
+        "🌌 **Website / Site : [b-loom.github.io/Voidcord](https://b-loom.github.io/Voidcord/)**",
+        "",
+        "**[English](#english)** · **[Français](#francais)**",
+        "",
+        "</div>",
+    ].join("\n");
+}
+
 function readmeDuDepot () {
-    const anglais = fs.readFileSync(ANGLAIS, "utf8").trimEnd();
-    const francais = fs.readFileSync(FRANCAIS, "utf8").trimEnd();
+    // Le titre de chaque langue doublerait celui de l'en-tête : il cède la place à un drapeau
+    const sansTitre = (texte, drapeau) => pourGithub(texte).trimEnd().replace(/^# Voidcord\n/, `## ${drapeau}\n`);
+    const anglais = sansTitre(fs.readFileSync(ANGLAIS, "utf8"), "🇬🇧 English");
+    const francais = sansTitre(fs.readFileSync(FRANCAIS, "utf8"), "🇫🇷 Français");
 
     return [
         "<!--",
@@ -76,7 +106,11 @@ function readmeDuDepot () {
         "  Toute modification faite directement dans ce fichier sera perdue.",
         "-->",
         "",
-        "**English below · [Version française](#francais)**",
+        enTete(),
+        "",
+        "---",
+        "",
+        '<a name="english"></a>',
         "",
         anglais,
         "",
