@@ -446,7 +446,7 @@ class MainActivity : AppCompatActivity(), PontVoidcord.HoteEcrans, PontDemarrage
         const val ETIQUETTE = "Voidcord"
         const val MATCH = FrameLayout.LayoutParams.MATCH_PARENT
         const val DOMAINE_LOCAL = "voidcord.androidplatform.net"
-        const val ADRESSE_VERSIONS = "https://github.com/B-loom/Voidcord-Apk/releases/latest"
+        const val ADRESSE_VERSIONS = "https://github.com/B-loom/Voidcord/releases"
         const val DEMANDE_MICRO = 1
         const val DEMANDE_NOTIFICATIONS = 2
     }

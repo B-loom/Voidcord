@@ -7,8 +7,8 @@ plugins {
 /*
  * L'APK a sa propre version, écrite dans `android/version.txt`.
  *
- * Elle ne suit plus celle de `package.json`. Le portage Android vit dans son dépôt —
- * B-loom/Voidcord-Apk — avec son changelog et ses publications : lui faire afficher le
+ * Elle ne suit plus celle de `package.json`. Le portage Android a son propre changelog,
+ * dans `apk/` — lui faire afficher le
  * numéro de l'application de bureau mentait sur ce qui tourne, et sur ce que la recherche
  * de mise à jour compare. `1.0.0` donne le code de version 10000, qui croît toujours ;
  * Android refuse d'installer par-dessus un code plus grand, donc une version de test déjà

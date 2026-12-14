@@ -11,7 +11,11 @@
 
 import { EventEmitter } from "events";
 
-const DEPOT = "https://api.github.com/repos/B-loom/Voidcord-Apk/releases/latest";
+/*
+ * L'APK n'a plus de dépôt à lui : ses versions paraîtraient parmi celles de Voidcord. Une
+ * version publiée sans fichier `.apk` est celle du bureau, et n'en est pas une ici.
+ */
+const DEPOT = "https://api.github.com/repos/B-loom/Voidcord/releases/latest";
 
 class AutoUpdater extends EventEmitter {
     autoDownload = false;
@@ -27,8 +31,9 @@ class AutoUpdater extends EventEmitter {
                 headers: { accept: "application/vnd.github+json", "user-agent": "Voidcord-Android" },
             });
             if (!reponse.ok) throw new Error(`GitHub a répondu ${reponse.status}`);
-            const publication = (await reponse.json()) as { tag_name?: string; html_url?: string };
-            const version = (publication.tag_name ?? "").replace(/^v/, "");
+            const publication = (await reponse.json()) as { tag_name?: string; html_url?: string; assets?: { name: string; }[]; };
+            const pourAndroid = publication.assets?.some(fichier => fichier.name.endsWith(".apk")) ?? false;
+            const version = pourAndroid ? (publication.tag_name ?? "").replace(/^v/, "") : this.currentVersion;
             if (!version) throw new Error("Aucune version publiée.");
             const info = { version, releaseName: version, files: [], path: publication.html_url ?? "", releaseDate: "" };
             if (this.estPlusRecente(this.currentVersion, version)) this.emit("update-available", info);

@@ -83,25 +83,8 @@ function demanderMaintenant (canal: string, ...args: unknown[]): unknown {
     }
 }
 
-/*
- * Les liens de Voidcord mènent à son dépôt ; sur Android, ils doivent mener au sien.
- *
- * L'onglet Voidcord des réglages — les nouveautés, la documentation, « à propos » — pointe
- * vers `B-loom/Voidcord`, et c'est juste sur l'ordinateur. Ici, c'est l'APK qui a son
- * changelog, ses versions et son site : les liens sont donc renvoyés vers
- * `B-loom/Voidcord-Apk`. Le dépôt du bureau reste atteignable depuis celui-là.
- */
-function versLeDepotMobile (adresse: string): string {
-    return adresse
-        .replace("github.com/B-loom/Voidcord/", "github.com/B-loom/Voidcord-Apk/")
-        .replace(/github\.com\/B-loom\/Voidcord$/, "github.com/B-loom/Voidcord-Apk")
-        .replace("b-loom.github.io/Voidcord/", "b-loom.github.io/Voidcord-Apk/")
-        .replace(/b-loom\.github\.io\/Voidcord$/, "b-loom.github.io/Voidcord-Apk");
-}
-
 /** Une action à exécuter par l'application elle-même : ouvrir un lien, copier, changer d'écran. */
 function action (type: string, valeur: unknown) {
-    if (type === "ouvrir-lien" && typeof valeur === "string") valeur = versLeDepotMobile(valeur);
     const natif = pontNatif();
     if (natif) natif.action(type, JSON.stringify(valeur ?? null));
     else console.warn("[Voidcord] aucune application native pour l'action", type);
