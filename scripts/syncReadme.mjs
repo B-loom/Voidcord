@@ -83,7 +83,7 @@ function enTete () {
         `![Windows](https://img.shields.io/badge/Windows-${version}-7c5cff?logo=windows)`,
         "![Android](https://img.shields.io/badge/Android-in%20development-3ddc84?logo=android)",
         "![Electron](https://img.shields.io/badge/made%20with-Electron-47848f?logo=electron)",
-        "[![Discord](https://img.shields.io/badge/Discord-help%20server-5865f2?logo=discord&logoColor=white)](https://discord.gg/TNTYSmy4mX)",
+        "[![Licence](https://img.shields.io/badge/licence-GPL--3.0-e879f9)](LICENSE)",
         "",
         "🌌 **Website / Site : [b-loom.github.io/Voidcord](https://b-loom.github.io/Voidcord/)**",
         "",

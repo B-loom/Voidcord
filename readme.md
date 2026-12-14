@@ -15,7 +15,7 @@
 ![Windows](https://img.shields.io/badge/Windows-1.3.2-7c5cff?logo=windows)
 ![Android](https://img.shields.io/badge/Android-in%20development-3ddc84?logo=android)
 ![Electron](https://img.shields.io/badge/made%20with-Electron-47848f?logo=electron)
-[![Discord](https://img.shields.io/badge/Discord-help%20server-5865f2?logo=discord&logoColor=white)](https://discord.gg/TNTYSmy4mX)
+[![Licence](https://img.shields.io/badge/licence-GPL--3.0-e879f9)](LICENSE)
 
 🌌 **Website / Site : [b-loom.github.io/Voidcord](https://b-loom.github.io/Voidcord/)**
 
@@ -58,7 +58,15 @@ together in one application: one window per account, the same client for all of 
 
 ## 💬 A word from Bloom
 
-> Hello! I'm Bloom. Right now, I am spending almost all my time on
+> Hello! I'm Bloom. I created this project because I had come across
+> [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient)'s project three years ago already. I wanted to
+> modify it my own way and turn it into my own Discord client, but I did not have Claude
+> yet, so I could not. Today, I can finally do it my way, and I am really happy about it.
+> Thank you to [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) and to **[Claude](https://claude.ai)**!
+
+## 🚧 Where is Voidcord at?
+
+> Right now, I am spending almost all my time on
 > **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, my Minecraft launcher written in
 > Rust. **Until I have finished all of its versions, Voidcord will not move forward much.**
 > But I am not giving it up: as soon as YOUlauncher is done, I will get back to Voidcord.
@@ -73,7 +81,7 @@ together in one application: one window per account, the same client for all of 
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows: 100 %">
 
-**📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), not released yet
+**📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), not released yet
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android: in development">
 
@@ -185,9 +193,9 @@ the text you are reading in **Voidcord → Documentation**.
 
 ## 🐞 A bug, a question?
 
-Join the Discord server: **https://discord.gg/TNTYSmy4mX**
+Tell me on GitHub: **[open an issue](https://github.com/B-loom/Voidcord/issues/new)**.
 
-That is the only place where I answer. For a bug, say what you were doing, what happened,
+For a bug, say what you were doing, what happened,
 your Voidcord version, and whether you were signed in with an account or with a bot — the
 two do not follow the same path through the application, and the answer depends on it.
 **Never post** your password or your tokens.
@@ -257,7 +265,16 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 ## 💬 Le mot de Bloom
 
-> Salut ! Je suis Bloom. En ce moment, je consacre presque tout mon temps à
+> Bonjour ! Je suis Bloom. J'ai créé ce projet parce que j'avais découvert celui
+> d'[aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) il y a déjà trois ans. Je voulais le modifier
+> à ma manière et en faire mon propre client Discord, mais je n'avais pas encore Claude,
+> alors je ne pouvais pas. Aujourd'hui, je peux enfin le faire à ma façon, et j'en suis
+> très content. Merci à [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) et à
+> **[Claude](https://claude.ai)** !
+
+## 🚧 Où en est Voidcord ?
+
+> En ce moment, je consacre presque tout mon temps à
 > **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, mon launcher Minecraft écrit
 > en Rust. **Tant que je n'aurai pas fini toutes ses versions, Voidcord n'avancera plus
 > beaucoup.** Mais je ne l'abandonne pas : dès que YOUlauncher est terminé, je reprends
@@ -273,7 +290,7 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows : 100 %">
 
-**📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), pas encore publiée
+**📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), pas encore publiée
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android : en développement">
 
@@ -390,9 +407,9 @@ cette page est le texte que tu lis dans **Voidcord → Documentation**.
 
 ## 🐞 Un bug, une question ?
 
-Rejoins le serveur Discord : **https://discord.gg/TNTYSmy4mX**
+Dis-le-moi sur GitHub : **[ouvre une issue](https://github.com/B-loom/Voidcord/issues/new)**.
 
-C'est le seul endroit où je réponds. Pour un bug, dis ce que tu faisais, ce qui s'est passé,
+Pour un bug, dis ce que tu faisais, ce qui s'est passé,
 ta version de Voidcord, et si tu étais connecté avec un compte ou avec un bot — les deux ne
 suivent pas le même chemin dans l'application, et la réponse en dépend. **Ne poste jamais**
 ton mot de passe ni tes tokens.

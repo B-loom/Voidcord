@@ -10,7 +10,8 @@ Un client Discord de bureau (Electron) qui réunit comptes et bots dans une seul
 application, dérivé de [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient).
 
 - Site : https://b-loom.github.io/Voidcord/
-- Serveur d'entraide : https://discord.gg/TNTYSmy4mX
+- Bugs et questions : les issues GitHub (le serveur d'entraide Discord a fermé)
+- Version Android : la vitrine (README, changelog) est dans `apk/`, son site dans `docs/apk/`
 
 ## Le piège principal : ne jamais écrire dans `Vencord/`
 

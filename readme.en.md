@@ -29,7 +29,15 @@ together in one application: one window per account, the same client for all of 
 
 ## 💬 A word from Bloom
 
-> Hello! I'm Bloom. Right now, I am spending almost all my time on
+> Hello! I'm Bloom. I created this project because I had come across
+> [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient)'s project three years ago already. I wanted to
+> modify it my own way and turn it into my own Discord client, but I did not have Claude
+> yet, so I could not. Today, I can finally do it my way, and I am really happy about it.
+> Thank you to [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) and to **[Claude](https://claude.ai)**!
+
+## 🚧 Where does Voidcord stand?
+
+> Right now, I am spending almost all my time on
 > **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, my Minecraft launcher written in
 > Rust. **Until I have finished all of its versions, Voidcord will not move forward much.**
 > But I am not giving it up: as soon as YOUlauncher is done, I will get back to Voidcord.
@@ -45,7 +53,7 @@ together in one application: one window per account, the same client for all of 
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows: 100 %">
 
-**📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), not released yet
+**📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), not released yet
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android: in development">
 
@@ -158,9 +166,9 @@ the text you are reading in **Voidcord → Documentation**.
 
 ## 🐞 A bug, a question?
 
-Join the Discord server: **https://discord.gg/TNTYSmy4mX**
+Tell me on GitHub: **[open an issue](https://github.com/B-loom/Voidcord/issues/new)**.
 
-That is the only place where I answer. For a bug, say what you were doing, what happened,
+For a bug, say what you were doing, what happened,
 your Voidcord version, and whether you were signed in with an account or with a bot — the
 two do not follow the same path through the application, and the answer depends on it.
 **Never post** your password or your tokens.

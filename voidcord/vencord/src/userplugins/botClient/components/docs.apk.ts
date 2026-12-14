@@ -3,7 +3,7 @@
 /*
  * Ce que l'onglet Voidcord affiche sur Android, et nulle part ailleurs.
  *
- * Le portage Android vit dans son propre dépôt — B-loom/Voidcord-Apk — avec sa version,
+ * Le portage Android a sa vitrine dans `apk/` de ce dépôt — avec sa version,
  * son changelog et ses publications. Lui faire afficher la documentation de l'application
  * de bureau mentait deux fois : sur ce qui tourne, et sur ce qu'il faut faire pour
  * l'installer. `VoidcordTab` choisit entre ces textes et ceux de `docs.ts` selon la
@@ -51,9 +51,9 @@ Une partie vient de Voidcord, l'autre de Discord.
 
 ## Où trouver le reste
 
-Le dépôt : https://github.com/B-loom/Voidcord-Apk
+Le dépôt : https://github.com/B-loom/Voidcord/tree/main/apk
 
-Le site : https://b-loom.github.io/Voidcord-Apk/
+Le site : https://b-loom.github.io/Voidcord/apk/
 `;
 
 export const README_APK_EN = `# Voidcord Apk
@@ -93,9 +93,9 @@ Some of this is Voidcord, some of it is Discord.
 
 ## Where to find the rest
 
-The repository: https://github.com/B-loom/Voidcord-Apk
+The repository: https://github.com/B-loom/Voidcord/tree/main/apk
 
-The website: https://b-loom.github.io/Voidcord-Apk/
+The website: https://b-loom.github.io/Voidcord/apk/
 `;
 
 export const CHANGELOG_APK = `# Nouveautés

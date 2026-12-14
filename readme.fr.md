@@ -31,7 +31,16 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 ## 💬 Le mot de Bloom
 
-> Salut ! Je suis Bloom. En ce moment, je consacre presque tout mon temps à
+> Bonjour ! Je suis Bloom. J'ai créé ce projet parce que j'avais découvert celui
+> d'[aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) il y a déjà trois ans. Je voulais le modifier
+> à ma manière et en faire mon propre client Discord, mais je n'avais pas encore Claude,
+> alors je ne pouvais pas. Aujourd'hui, je peux enfin le faire à ma façon, et j'en suis
+> très content. Merci à [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) et à
+> **[Claude](https://claude.ai)** !
+
+## 🚧 Où en est Voidcord ?
+
+> En ce moment, je consacre presque tout mon temps à
 > **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, mon launcher Minecraft écrit
 > en Rust. **Tant que je n'aurai pas fini toutes ses versions, Voidcord n'avancera plus
 > beaucoup.** Mais je ne l'abandonne pas : dès que YOUlauncher est terminé, je reprends
@@ -48,7 +57,7 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows : 100 %">
 
-**📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord-Apk), pas encore publiée
+**📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), pas encore publiée
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android : en développement">
 
@@ -166,9 +175,9 @@ cette page est le texte que tu lis dans **Voidcord → Documentation**.
 
 ## 🐞 Un bug, une question ?
 
-Rejoins le serveur Discord : **https://discord.gg/TNTYSmy4mX**
+Dis-le-moi sur GitHub : **[ouvre une issue](https://github.com/B-loom/Voidcord/issues/new)**.
 
-C'est le seul endroit où je réponds. Pour un bug, dis ce que tu faisais, ce qui s'est passé,
+Pour un bug, dis ce que tu faisais, ce qui s'est passé,
 ta version de Voidcord, et si tu étais connecté avec un compte ou avec un bot — les deux ne
 suivent pas le même chemin dans l'application, et la réponse en dépend. **Ne poste jamais**
 ton mot de passe ni tes tokens.
