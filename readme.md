@@ -441,3 +441,9 @@ licence GPL-3.0.
 
 Discord est une marque de Discord Inc. Voidcord n'est ni affilié à Discord, ni approuvé
 par Discord.
+
+---
+
+### 👀 Project views · Vues du projet
+
+<img src="https://count.getloli.com/@B-loom-Voidcord?name=B-loom-Voidcord&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Voidcord view counter"/>
