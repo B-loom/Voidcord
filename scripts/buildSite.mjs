@@ -40,7 +40,8 @@ function changelogDe (fichier, nom) {
 const REPO = "https://github.com/B-loom/Voidcord";
 // Le serveur Discord a fermé : les bugs et les questions passent par GitHub
 const ISSUES = `${REPO}/issues`;
-const DOWNLOAD = `${REPO}/releases/latest/download/Voidcord-win-x64.exe`;
+// Pas « latest » : ce peut être la version Switch, qui n'a pas d'installateur Windows
+const DOWNLOAD = `${REPO}/releases/download/v${pkg.version}/Voidcord-win-x64.exe`;
 const ORIGINE = "https://github.com/aiko-chan-ai/DiscordBotClient";
 
 const escape = (text) =>
