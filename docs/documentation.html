@@ -27,31 +27,39 @@
 
 <main class="wrap">
 <article class="prose"><h1>Voidcord</h1>
-<p>Voidcord is a desktop Discord client that brings <strong>your Discord accounts</strong> and <strong>your bots</strong></p>
+<p>Voidcord is a Discord client for Windows and Nintendo Switch that brings <strong>your Discord accounts</strong> and <strong>your bots</strong></p>
 <p>together in one application: one window per account, the same client for all of them.</p>
 <hr>
 <h2>⚠️ Read this before using Voidcord</h2>
 <blockquote><p><strong>This project was written with <a href="https://claude.ai">Claude</a>, Anthropic's assistant.</strong></p></blockquote>
 <blockquote><p><strong>I am responsible for nothing.</strong> Not for a disabled or banned account, not for a deleted</p><p>bot, not for lost data, not for your computer crashing, not for anything else that</p><p>happens while using Voidcord. You use it at your own risk.</p></blockquote>
 <blockquote><p><strong>A third-party client goes against Discord's terms of service.</strong> Logging in with a user</p><p>account from anything other than the official client can get that account disabled. Bots</p><p>use the official API and do not have this problem.</p></blockquote>
+<blockquote><p><strong>⚠️ IMPORTANT: if you can, sign in with a second account, not with your main one.</strong> The risk</p><p>of Discord disabling an account used in Voidcord is very small, but it exists, and nobody can</p><p>promise otherwise. This is true on Windows and on Switch.</p></blockquote>
 <blockquote><p><strong>Voidcord is not an original project.</strong> It is a modified version of</p><p><strong><a href="https://github.com/aiko-chan-ai/DiscordBotClient">aiko-chan-ai/DiscordBotClient</a></strong>,</p><p>which deserves all the credit for the underlying work. Thank you to its author.</p></blockquote>
 <blockquote><p><strong>Discord updates do not come from me.</strong> When Discord changes and the client breaks, I</p><p>wait for <strong>aiko-chan-ai</strong> to publish an update to the original project, then carry it</p><p>over here. So time can pass between something breaking and it being fixed.</p></blockquote>
 <hr>
 <h2>💬 A word from Bloom</h2>
 <blockquote><p>Hello! I'm Bloom. I created this project because I had come across</p><p><a href="https://github.com/aiko-chan-ai/DiscordBotClient">aiko-chan-ai</a>'s project three years ago already. I wanted to</p><p>modify it my own way and turn it into my own Discord client, but I did not have Claude</p><p>yet, so I could not. Today, I can finally do it my way, and I am really happy about it.</p><p>Thank you to <a href="https://github.com/aiko-chan-ai/DiscordBotClient">aiko-chan-ai</a> and to <strong><a href="https://claude.ai">Claude</a></strong>!</p></blockquote>
-<h2>🚧 Where is Voidcord at?</h2>
+<h2>🚧 Where does Voidcord stand?</h2>
 <blockquote><p>Right now, I am spending almost all my time on</p><p><strong><a href="https://github.com/B-loom/YOUlauncher">YOUlauncher</a></strong>, my Minecraft launcher written in</p><p>Rust. <strong>Until I have finished all of its versions, Voidcord will not move forward much.</strong></p><p>But I am not giving it up: as soon as YOUlauncher is done, I will get back to Voidcord.</p></blockquote>
-<blockquote><p><strong>Version 1.3.3 is still coming, and it will be better.</strong> It will bring a lot of new</p><p>features, and it will be improved even beyond what was planned. Its release date is not</p><p>set yet.</p></blockquote>
+<blockquote><p><strong>The Nintendo Switch version is out!</strong> See "Installing" below.</p></blockquote>
+<blockquote><p><strong>On Windows, the new version is coming soon.</strong> It will bring a lot of new features, and it</p><p>will be improved even beyond what was planned.</p></blockquote>
 <h2>🌐 The website</h2>
 <p><strong>https://b-loom.github.io/Voidcord/</strong></p>
 <p>Download, documentation, what's new and licence, all in one place.</p>
 <h2>📥 Installing</h2>
-<p>Download the latest installer from the website or from the</p>
-<p><a href="https://github.com/B-loom/Voidcord/releases">Releases</a> page, then run it.</p>
-<p>It lets you choose the install folder and creates the usual shortcuts.</p>
-<p>Windows will probably show a warning on launch: the application is not signed with a paid</p>
-<p>certificate. Go through "More info", then "Run anyway".</p>
+<h3>🪟 Windows</h3>
+<p><strong>The new Windows version is coming soon.</strong> Until then, 1.3.2 is available.</p>
+<ol><li>Download <code>Voidcord-win-x64.exe</code> from the website or from the <a href="https://github.com/B-loom/Voidcord/releases/tag/v1.3.2">1.3.2 page</a>.</li><li>Run it. Windows will probably show a warning, because the application is not signed with a paid certificate: go through "More info", then "Run anyway".</li><li>Choose the install folder. The usual shortcuts are created.</li></ol>
+<h3>🎮 Nintendo Switch</h3>
+<p>You need an unlocked console with <a href="https://github.com/Atmosphere-NX/Atmosphere">Atmosphère</a>.</p>
+<ol><li>Download <a href="https://github.com/B-loom/Voidcord/releases/download/switch-2.0.0/Voidcord-switch.zip">Voidcord-switch.zip</a>.</li><li>Extract it to the root of the SD card. You should find <code>switch/Voidcord/Voidcord.nro</code> and the <code>switch/Voidcord/navigateur</code> folder there.</li><li>On the console, start a game while holding <strong>R</strong> to open the Homebrew Menu, then choose Voidcord. Do not go through the Album: the console gives it too little memory.</li><li>For a Discord account: "Add an account", "Account" tab, then "Open Discord". The easiest way is to scan the QR code with the Discord app on your phone.</li></ol>
+<p><strong>Tested with firmware 23.0.1 and Atmosphère 1.12.3.</strong> Voidcord should work on many other</p>
+<p>versions, but they have not been tried.</p>
+<p><strong>Important: if you can, sign in with a second account.</strong> The risk of Discord disabling your</p>
+<p>account is very small, but it exists.</p>
 <h2>🔑 Signing in</h2>
+<p>This part and the next ones describe the Windows version.</p>
 <h3>With a Discord account</h3>
 <p>Open the login window — from the link under the sign-in button, from "Add an account", or</p>
 <p>from Voidcord's icon in the system tray. Enter your email address and your password; Voidcord</p>

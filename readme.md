@@ -10,9 +10,10 @@
 
 # Voidcord
 
-**Your Discord accounts and your bots in one desktop app — one window per account, the same client for all of them.**
+**Your Discord accounts and your bots in one app, on Windows and Nintendo Switch.**
 
 ![Windows](https://img.shields.io/badge/Windows-1.3.2-7c5cff?logo=windows)
+![Nintendo Switch](https://img.shields.io/badge/Nintendo%20Switch-2.0.0-e60012)
 ![Android](https://img.shields.io/badge/Android-in%20development-3ddc84?logo=android)
 ![Electron](https://img.shields.io/badge/made%20with-Electron-47848f?logo=electron)
 [![Licence](https://img.shields.io/badge/licence-GPL--3.0-e879f9)](LICENSE)
@@ -29,7 +30,7 @@
 
 ## 🇬🇧 English
 
-Voidcord is a desktop Discord client that brings **your Discord accounts** and **your bots**
+Voidcord is a Discord client for Windows and Nintendo Switch that brings **your Discord accounts** and **your bots**
 together in one application: one window per account, the same client for all of them.
 
 ---
@@ -45,6 +46,10 @@ together in one application: one window per account, the same client for all of 
 > **A third-party client goes against Discord's terms of service.** Logging in with a user
 > account from anything other than the official client can get that account disabled. Bots
 > use the official API and do not have this problem.
+
+> **⚠️ IMPORTANT: if you can, sign in with a second account, not with your main one.** The risk
+> of Discord disabling an account used in Voidcord is very small, but it exists, and nobody can
+> promise otherwise. This is true on Windows and on Switch.
 
 > **Voidcord is not an original project.** It is a modified version of
 > **[aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient)**,
@@ -64,16 +69,17 @@ together in one application: one window per account, the same client for all of 
 > yet, so I could not. Today, I can finally do it my way, and I am really happy about it.
 > Thank you to [aiko-chan-ai](https://github.com/aiko-chan-ai/DiscordBotClient) and to **[Claude](https://claude.ai)**!
 
-## 🚧 Where is Voidcord at?
+## 🚧 Where does Voidcord stand?
 
 > Right now, I am spending almost all my time on
 > **[YOUlauncher](https://github.com/B-loom/YOUlauncher)**, my Minecraft launcher written in
 > Rust. **Until I have finished all of its versions, Voidcord will not move forward much.**
 > But I am not giving it up: as soon as YOUlauncher is done, I will get back to Voidcord.
 
-> **Version 1.3.3 is still coming, and it will be better.** It will bring a lot of new
-> features, and it will be improved even beyond what was planned. Its release date is not
-> set yet.
+> **The Nintendo Switch version is out!** See "Installing" below.
+
+> **On Windows, the new version is coming soon.** It will bring a lot of new features, and it
+> will be improved even beyond what was planned.
 
 ## 📈 Progress
 
@@ -81,13 +87,13 @@ together in one application: one window per account, the same client for all of 
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows: 100 %">
 
+**🎮 Nintendo Switch** — ✅ available: [Voidcord 2.0.0 for Switch](https://github.com/B-loom/Voidcord/releases/tag/switch-2.0.0)
+
 **📱 Android** — 🛠️ in development: [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), not released yet
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android: in development">
 
-**🚀 Voidcord 1.3.3** — ⏸️ paused while I finish YOUlauncher
-
-<img src=".github/readme/avancement-1.3.3.svg" width="460" alt="Voidcord 1.3.3: paused">
+**🚀 New Windows version** — 🔜 coming soon
 
 ---
 
@@ -95,13 +101,14 @@ together in one application: one window per account, the same client for all of 
 
 | Version | Released | What it brings | Download | Status |
 |:--|:--|:--|:--|:--|
-| **Voidcord 1.3.3** | coming | A lot of new features | ⚪ Not out yet | ⏸️ **Paused** |
-| **Voidcord 1.3.2** | 04/12/2026 | Based on **DiscordBotClient 3.10.7** · fonts, call encryption, attachments and microphone fixed | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Latest** |
+| **Voidcord 2.0.0 for Switch** | 24/12/2026 | The first Nintendo Switch version: the real Discord, voice channels, screen sharing | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/switch-2.0.0) | 💜 **Latest on Switch** |
+| **New Windows version** | soon | A lot of new features | ⚪ Not out yet | 🔜 **Coming soon** |
+| **Voidcord 1.3.2** | 04/12/2026 | Based on **DiscordBotClient 3.10.7** · fonts, call encryption, attachments and microphone fixed | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Latest on Windows** |
 | **Voidcord 1.3.1** | 09/11/2026 | Nebula becomes Voidcord | 🟢 [Available](https://github.com/B-loom/Voidcord/releases/tag/v1.3.1) | 🟡 Update recommended |
 | **Nebula 1.2.4 → 1.2.9** | 29/10 → 07/11/2026 | The first versions, under the old name | 🟢 [Available](https://github.com/B-loom/Voidcord/releases) | 🔴 No longer supported: install Voidcord |
 
 💜 latest version · 🟡 still works, update when you want · 🔴 no longer supported ·
-⏸️ paused. Voidcord offers the update itself when it starts.
+🔜 coming soon. Voidcord offers the update itself when it starts.
 
 ---
 
@@ -113,14 +120,32 @@ Download, documentation, what's new and licence, all in one place.
 
 ## 📥 Installing
 
-Download the latest installer from the website or from the
-[Releases](https://github.com/B-loom/Voidcord/releases) page, then run it.
-It lets you choose the install folder and creates the usual shortcuts.
+### 🪟 Windows
 
-Windows will probably show a warning on launch: the application is not signed with a paid
-certificate. Go through "More info", then "Run anyway".
+**The new Windows version is coming soon.** Until then, 1.3.2 is available.
+
+1. Download `Voidcord-win-x64.exe` from the website or from the [1.3.2 page](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2).
+2. Run it. Windows will probably show a warning, because the application is not signed with a paid certificate: go through "More info", then "Run anyway".
+3. Choose the install folder. The usual shortcuts are created.
+
+### 🎮 Nintendo Switch
+
+You need an unlocked console with [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere).
+
+1. Download [Voidcord-switch.zip](https://github.com/B-loom/Voidcord/releases/download/switch-2.0.0/Voidcord-switch.zip).
+2. Extract it to the root of the SD card. You should find `switch/Voidcord/Voidcord.nro` and the `switch/Voidcord/navigateur` folder there.
+3. On the console, start a game while holding **R** to open the Homebrew Menu, then choose Voidcord. Do not go through the Album: the console gives it too little memory.
+4. For a Discord account: "Add an account", "Account" tab, then "Open Discord". The easiest way is to scan the QR code with the Discord app on your phone.
+
+**Tested with firmware 23.0.1 and Atmosphère 1.12.3.** Voidcord should work on many other
+versions, but they have not been tried.
+
+**Important: if you can, sign in with a second account.** The risk of Discord disabling your
+account is very small, but it exists.
 
 ## 🔑 Signing in
+
+This part and the next ones describe the Windows version.
 
 ### With a Discord account
 
@@ -209,6 +234,9 @@ Voidcord stands on the work of these projects. Thank you to their authors.
 | [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | The whole base: the local server, the client, bot sign-in | GPL-3.0 |
 | [Vencord](https://github.com/Vendicated/Vencord) | The plugin system Voidcord's screens run on | GPL-3.0 |
 | [Electron](https://www.electronjs.org) | The desktop window | MIT |
+| [Servo](https://servo.org) | The browser of the Switch version | MPL-2.0 |
+| [FFmpeg](https://ffmpeg.org) | Videos in the Switch version | GPL-2.0 or later |
+| [devkitPro and libnx](https://devkitpro.org) | The tools used to build the Switch version | several, including ISC |
 | [nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) | Node.js in the Android version | MIT |
 | [Claude](https://claude.ai) (Anthropic) | Helped write and test the code of this project | — |
 
@@ -234,7 +262,7 @@ Discord.
 
 ## 🇫🇷 Français
 
-Voidcord est un client Discord de bureau qui réunit **tes comptes Discord** et **tes bots**
+Voidcord est un client Discord pour Windows et Nintendo Switch qui réunit **tes comptes Discord** et **tes bots**
 dans une seule application : une fenêtre par compte, le même client pour tous.
 
 ---
@@ -251,6 +279,11 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > avec un compte utilisateur depuis autre chose que le client officiel peut entraîner la
 > désactivation de ce compte. Les bots, eux, utilisent l'API officielle et ne posent pas
 > ce problème.
+
+> **⚠️ IMPORTANT : si tu peux, connecte-toi avec un deuxième compte, pas avec ton compte
+> principal.** Le risque que Discord désactive un compte utilisé dans Voidcord est très petit,
+> mais il existe, et personne ne peut garantir le contraire. C'est vrai sur Windows comme sur
+> Switch.
 
 > **Voidcord n'est pas un projet original.** C'est une version modifiée de
 > **[aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient)**,
@@ -280,9 +313,10 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > beaucoup.** Mais je ne l'abandonne pas : dès que YOUlauncher est terminé, je reprends
 > Voidcord.
 
-> **La 1.3.3 arrive quand même, et en mieux.** Elle apportera beaucoup de nouvelles
-> fonctionnalités, et elle sera encore plus améliorée que ce qui était prévu. Sa date de
-> sortie n'est pas encore fixée.
+> **La version Nintendo Switch est sortie !** Voir « Installer », plus bas.
+
+> **Sur Windows, la nouvelle version sortira bientôt.** Elle apportera beaucoup de nouvelles
+> fonctionnalités, et elle sera encore plus améliorée que ce qui était prévu.
 
 ## 📈 Avancement
 
@@ -290,13 +324,13 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 <img src=".github/readme/avancement-windows.svg" width="460" alt="Windows : 100 %">
 
+**🎮 Nintendo Switch** — ✅ disponible : [Voidcord 2.0.0 pour Switch](https://github.com/B-loom/Voidcord/releases/tag/switch-2.0.0)
+
 **📱 Android** — 🛠️ en développement : [Voidcord Apk](https://github.com/B-loom/Voidcord/tree/main/apk), pas encore publiée
 
 <img src=".github/readme/avancement-android.svg" width="460" alt="Android : en développement">
 
-**🚀 Voidcord 1.3.3** — ⏸️ en pause, le temps de finir YOUlauncher
-
-<img src=".github/readme/avancement-1.3.3.svg" width="460" alt="Voidcord 1.3.3 : en pause">
+**🚀 Nouvelle version Windows** — 🔜 elle sortira bientôt
 
 ---
 
@@ -304,13 +338,14 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 
 | Version | Sortie | Ce qu'elle apporte | Téléchargement | Statut |
 |:--|:--|:--|:--|:--|
-| **Voidcord 1.3.3** | à venir | Beaucoup de nouvelles fonctionnalités | ⚪ Pas encore sortie | ⏸️ **En pause** |
-| **Voidcord 1.3.2** | 04/12/2026 | Base **DiscordBotClient 3.10.7** · polices, chiffrement des appels, pièces jointes et micro réparés | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Dernière** |
+| **Voidcord 2.0.0 pour Switch** | 24/12/2026 | La première version pour Nintendo Switch : le vrai Discord, les salons vocaux, le partage d'écran | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/switch-2.0.0) | 💜 **Dernière sur Switch** |
+| **Nouvelle version Windows** | bientôt | Beaucoup de nouvelles fonctionnalités | ⚪ Pas encore sortie | 🔜 **Bientôt** |
+| **Voidcord 1.3.2** | 04/12/2026 | Base **DiscordBotClient 3.10.7** · polices, chiffrement des appels, pièces jointes et micro réparés | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2) | 💜 **Dernière sur Windows** |
 | **Voidcord 1.3.1** | 09/11/2026 | Nebula devient Voidcord | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases/tag/v1.3.1) | 🟡 Mise à jour conseillée |
 | **Nebula 1.2.4 → 1.2.9** | 29/10 → 07/11/2026 | Les premières versions, sous l'ancien nom | 🟢 [Disponible](https://github.com/B-loom/Voidcord/releases) | 🔴 Plus suivie : installe Voidcord |
 
 💜 dernière version · 🟡 fonctionne encore, mets à jour quand tu veux · 🔴 plus suivie ·
-⏸️ en pause. Voidcord te propose lui-même la mise à jour à son démarrage.
+🔜 bientôt. Voidcord te propose lui-même la mise à jour à son démarrage.
 
 ---
 
@@ -322,15 +357,32 @@ Téléchargement, documentation, nouveautés et licence, au même endroit.
 
 ## 📥 Installer
 
-Télécharge l'installateur de la dernière version depuis le site ou depuis la page
-[Releases](https://github.com/B-loom/Voidcord/releases), puis lance-le.
-Il te laisse choisir le dossier d'installation et crée les raccourcis habituels.
+### 🪟 Windows
 
-Windows affichera probablement un avertissement au lancement : l'application n'est pas
-signée par un certificat payant. Passe par « Informations complémentaires » puis
-« Exécuter quand même ».
+**La nouvelle version Windows sortira bientôt.** En attendant, la 1.3.2 est disponible.
+
+1. Télécharge `Voidcord-win-x64.exe` depuis le site ou depuis la page [de la 1.3.2](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2).
+2. Lance-le. Windows affichera probablement un avertissement, car l'application n'est pas signée par un certificat payant : passe par « Informations complémentaires », puis « Exécuter quand même ».
+3. Choisis le dossier d'installation. Les raccourcis habituels sont créés.
+
+### 🎮 Nintendo Switch
+
+Il faut une console débloquée, avec [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere).
+
+1. Télécharge [Voidcord-switch.zip](https://github.com/B-loom/Voidcord/releases/download/switch-2.0.0/Voidcord-switch.zip).
+2. Décompresse-le à la racine de la carte SD. Tu dois y trouver `switch/Voidcord/Voidcord.nro` et le dossier `switch/Voidcord/navigateur`.
+3. Sur la console, lance un jeu en maintenant **R** pour ouvrir le Homebrew Menu, puis choisis Voidcord. Ne passe pas par l'album : la console y donne trop peu de mémoire.
+4. Pour un compte Discord : « Ajouter un compte », onglet « Compte », puis « Ouvrir Discord ». Le plus simple est de scanner le code QR avec l'application Discord de ton téléphone.
+
+**Testé avec le firmware 23.0.1 et Atmosphère 1.12.3.** Voidcord devrait marcher sur beaucoup
+d'autres versions, mais elles n'ont pas été essayées.
+
+**Important : si tu peux, connecte-toi avec un deuxième compte.** Le risque que Discord
+désactive ton compte est très petit, mais il existe.
 
 ## 🔑 Se connecter
+
+Cette partie et les suivantes décrivent la version Windows.
 
 ### Avec un compte Discord
 
@@ -423,6 +475,9 @@ Voidcord repose sur le travail de ces projets. Merci à leurs auteurs.
 | [aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient) | Toute la base : le serveur local, le client, la connexion des bots | GPL-3.0 |
 | [Vencord](https://github.com/Vendicated/Vencord) | Le système de plugins sur lequel tournent les écrans de Voidcord | GPL-3.0 |
 | [Electron](https://www.electronjs.org) | La fenêtre de bureau | MIT |
+| [Servo](https://servo.org) | Le navigateur de la version Switch | MPL-2.0 |
+| [FFmpeg](https://ffmpeg.org) | Les vidéos de la version Switch | GPL-2.0 ou suivante |
+| [devkitPro et libnx](https://devkitpro.org) | Les outils pour fabriquer la version Switch | plusieurs, dont ISC |
 | [nodejs-mobile](https://github.com/nodejs-mobile/nodejs-mobile) | Node.js dans la version Android | MIT |
 | [Claude](https://claude.ai) (Anthropic) | A aidé à écrire et à tester le code du projet | — |
 
@@ -441,9 +496,3 @@ licence GPL-3.0.
 
 Discord est une marque de Discord Inc. Voidcord n'est ni affilié à Discord, ni approuvé
 par Discord.
-
----
-
-### 👀 Project views · Vues du projet
-
-<img src="https://count.getloli.com/@B-loom-Voidcord?name=B-loom-Voidcord&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Voidcord view counter"/>

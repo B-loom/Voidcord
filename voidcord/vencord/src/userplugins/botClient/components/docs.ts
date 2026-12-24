@@ -11,7 +11,7 @@
 
 export const README = `# Voidcord
 
-Voidcord est un client Discord de bureau qui réunit **tes comptes Discord** et **tes bots**
+Voidcord est un client Discord pour Windows et Nintendo Switch qui réunit **tes comptes Discord** et **tes bots**
 dans une seule application : une fenêtre par compte, le même client pour tous.
 
 ---
@@ -28,6 +28,11 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > avec un compte utilisateur depuis autre chose que le client officiel peut entraîner la
 > désactivation de ce compte. Les bots, eux, utilisent l'API officielle et ne posent pas
 > ce problème.
+
+> **⚠️ IMPORTANT : si tu peux, connecte-toi avec un deuxième compte, pas avec ton compte
+> principal.** Le risque que Discord désactive un compte utilisé dans Voidcord est très petit,
+> mais il existe, et personne ne peut garantir le contraire. C'est vrai sur Windows comme sur
+> Switch.
 
 > **Voidcord n'est pas un projet original.** C'est une version modifiée de
 > **[aiko-chan-ai/DiscordBotClient](https://github.com/aiko-chan-ai/DiscordBotClient)**,
@@ -57,9 +62,10 @@ dans une seule application : une fenêtre par compte, le même client pour tous.
 > beaucoup.** Mais je ne l'abandonne pas : dès que YOUlauncher est terminé, je reprends
 > Voidcord.
 
-> **La 1.3.3 arrive quand même, et en mieux.** Elle apportera beaucoup de nouvelles
-> fonctionnalités, et elle sera encore plus améliorée que ce qui était prévu. Sa date de
-> sortie n'est pas encore fixée.
+> **La version Nintendo Switch est sortie !** Voir « Installer », plus bas.
+
+> **Sur Windows, la nouvelle version sortira bientôt.** Elle apportera beaucoup de nouvelles
+> fonctionnalités, et elle sera encore plus améliorée que ce qui était prévu.
 
 ## 🌐 Le site
 
@@ -69,15 +75,32 @@ Téléchargement, documentation, nouveautés et licence, au même endroit.
 
 ## 📥 Installer
 
-Télécharge l'installateur de la dernière version depuis le site ou depuis la page
-[Releases](https://github.com/B-loom/Voidcord/releases), puis lance-le.
-Il te laisse choisir le dossier d'installation et crée les raccourcis habituels.
+### 🪟 Windows
 
-Windows affichera probablement un avertissement au lancement : l'application n'est pas
-signée par un certificat payant. Passe par « Informations complémentaires » puis
-« Exécuter quand même ».
+**La nouvelle version Windows sortira bientôt.** En attendant, la 1.3.2 est disponible.
+
+1. Télécharge \`Voidcord-win-x64.exe\` depuis le site ou depuis la page [de la 1.3.2](https://github.com/B-loom/Voidcord/releases/tag/v1.3.2).
+2. Lance-le. Windows affichera probablement un avertissement, car l'application n'est pas signée par un certificat payant : passe par « Informations complémentaires », puis « Exécuter quand même ».
+3. Choisis le dossier d'installation. Les raccourcis habituels sont créés.
+
+### 🎮 Nintendo Switch
+
+Il faut une console débloquée, avec [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere).
+
+1. Télécharge [Voidcord-switch.zip](https://github.com/B-loom/Voidcord/releases/download/switch-2.0.0/Voidcord-switch.zip).
+2. Décompresse-le à la racine de la carte SD. Tu dois y trouver \`switch/Voidcord/Voidcord.nro\` et le dossier \`switch/Voidcord/navigateur\`.
+3. Sur la console, lance un jeu en maintenant **R** pour ouvrir le Homebrew Menu, puis choisis Voidcord. Ne passe pas par l'album : la console y donne trop peu de mémoire.
+4. Pour un compte Discord : « Ajouter un compte », onglet « Compte », puis « Ouvrir Discord ». Le plus simple est de scanner le code QR avec l'application Discord de ton téléphone.
+
+**Testé avec le firmware 23.0.1 et Atmosphère 1.12.3.** Voidcord devrait marcher sur beaucoup
+d'autres versions, mais elles n'ont pas été essayées.
+
+**Important : si tu peux, connecte-toi avec un deuxième compte.** Le risque que Discord
+désactive ton compte est très petit, mais il existe.
 
 ## 🔑 Se connecter
+
+Cette partie et les suivantes décrivent la version Windows.
 
 ### Avec un compte Discord
 
